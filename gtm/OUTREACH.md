@@ -13,7 +13,8 @@ Steps:
 2. **Notify them.** One short message per organisation, by email or business-channel DM: you are featured on CreatirCentral, your standard roles are listed, matched applications will arrive by email, and claiming your page is free. Claiming lets them correct the listing, update roles, and choose where applications go.
 3. **One follow-up at day 7** if unclaimed. Never a third. An unclaimed listing stays up; it is a business listing, not a subscription they opted into.
 4. **On a claim:** verify the claimant is actually from that business (business email domain or the business's own channel), then hand them control of the listing. Hand role loading to the business manager.
-5. Success measure: roles live and listings claimed. Twenty live roles is the product threshold; the claim rate is the second number, because a claimed listing is a relationship.
+5. **Every listing publishes its response rate.** Because applications flow through us, we can measure what no job board can: the share of applications each agency actually responds to, and how fast. That number sits on the listing, public, next to the agency's name. An agency that ignores applicants watches its rate rot in public; an agency that claims its page and works its inbox watches it climb. This is the check-in engine: they do not return out of love for us, they return because their number is showing.
+6. Success measure: roles live and listings claimed. Twenty live roles is the product threshold; the claim rate is the second number, because a claimed listing is a relationship.
 
 Rules that keep this clean: listings are factual and correctable on request, a business can always fix its own facts, and removal requests from a business about its own listing are honoured. We list businesses, never private individuals' personal data.
 
