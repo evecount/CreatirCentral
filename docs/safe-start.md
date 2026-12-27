@@ -48,6 +48,22 @@ Pro are 18+ only.
 - All sessions are supervised, parents can attend, and safeguarding concerns
   are escalated to the parent and, where needed, the proper authorities.
 
+## The advertising rule
+
+Consent to take a class is not consent to be in an advertisement. This is
+the rule Safe Start teaches every parent on day one, because it is where
+studios and platforms cross the line today: class footage of minors,
+including suggestive choreography copied from adult performers, posted
+publicly to sell the studio.
+
+- Publicity use of a minor's image is a separate, specific, written consent,
+  never bundled into class enrolment terms.
+- It can be withdrawn, and withdrawal means the footage comes down.
+- Sexualised choreography, costuming, or presentation of minors is never
+  acceptable advertising material, with or without a signature.
+- If a business wants a young person's image to make money, that is
+  commercial work, and it waits until she is 18 and can sign for herself.
+
 ## Why it exists
 
 The unregulated version of this industry reaches young people first, at 12,
