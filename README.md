@@ -2,6 +2,8 @@
 
 **We turn Singapore creators into paid brand creators for remote-work and AI tools.**
 
+In one line: a standard model agency framework, built for creators. Roster, rate card, usage licensing, signed consent, and a published standard a creator can point to, the structure models have had for decades and creators have never been given.
+
 CreatirCentral is a creator broker for one niche: careers, remote work, and AI job tools. We sit two levels above the video. Creators film. Brands sell subscriptions. We own the roster, the matching, the scripts, the approval flow, and the payouts.
 
 - **Creators** apply free, get briefs and script help, film short vertical videos, and get paid on brand approval. Optional Creator Pro is $39/month for early briefs, a portfolio page, and automation tools. Pro is never required to apply.
