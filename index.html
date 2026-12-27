@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CreatirCentral: Paid Brand Creators for Remote-Work and AI Tools</title>
+<meta name="description" content="CreatirCentral turns Singapore creators into paid brand creators for remote-work and AI tools. Creators apply free. Brands hire vetted creators with one brief.">
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1d212b; --text:#f4f4f2; --muted:#b8bcc7;
+    --accent:#ffd166; --accent2:#7ee0c2; --line:#2a2f3c; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  a{color:var(--accent2)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(15,17,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+  .logo{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none;letter-spacing:.2px}
+  .logo span{color:var(--accent)}
+  .navlinks{display:flex;gap:16px;font-size:.92rem}
+  .navlinks a{color:var(--muted);text-decoration:none}
+  .navlinks a:hover{color:var(--text)}
+  @media(max-width:560px){.navlinks{display:none}}
+  .hero{padding:64px 0 48px;text-align:left}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--panel)}
+  h1{font-size:2.4rem;line-height:1.12;margin:20px 0 14px;max-width:16em}
+  h1 .hl{color:var(--accent)}
+  .lead{font-size:1.13rem;color:var(--muted);max-width:38em;margin:0 0 28px}
+  @media(min-width:720px){h1{font-size:3.2rem}.hero{padding:84px 0 60px}}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 22px;font-size:1rem;border:1px solid transparent;cursor:pointer}
+  .btn-primary{background:var(--accent);color:#171207}
+  .btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--accent2)}
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.7rem;line-height:1.2;margin:0 0 10px}
+  .sub{color:var(--muted);max-width:44em;margin:0 0 26px}
+  .grid{display:grid;gap:16px}
+  @media(min-width:720px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:1fr 1fr 1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{margin:0 0 10px;font-size:1.12rem}
+  .card p,.card li{color:var(--muted)}
+  .steps{list-style:none;margin:0;padding:0;counter-reset:step}
+  .steps li{padding:10px 0 10px 44px;position:relative;color:var(--muted)}
+  .steps li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;background:var(--panel2);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+  .steps li strong{color:var(--text)}
+  .tag{display:inline-block;font-size:.78rem;font-weight:700;color:#171207;background:var(--accent2);border-radius:999px;padding:3px 10px;margin-bottom:12px}
+  .price{font-size:2rem;font-weight:800;margin:6px 0}
+  .price small{font-size:.95rem;color:var(--muted);font-weight:600}
+  form{display:grid;gap:14px}
+  label{font-weight:600;font-size:.95rem;display:block;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:1rem;font-family:inherit}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent2);outline-offset:1px}
+  .check{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:var(--muted);font-size:.95rem}
+  .check input{width:auto;margin-top:4px}
+  .note{font-size:.88rem;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:12px 14px}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+  summary{font-weight:700;cursor:pointer}
+  details p{color:var(--muted);margin:10px 0 0}
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.92rem}
+  footer p{margin:4px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Creatir<span>Central</span></a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#consent">Consent first</a>
+      <a href="#niche">The niche</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#apply">Apply</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Hero -->
+  <div class="wrap hero">
+    <span class="eyebrow">Singapore creators, paid brand work</span>
+    <h1>CreatirCentral turns Singapore creators into <span class="hl">paid brand creators</span> for remote-work and AI tools.</h1>
+    <p class="lead">We match vetted creators with companies that sell remote job platforms, AI job tools, and career products. Creators get briefs, scripts, and paid work. Brands get creators who can actually sell their product, without recruiting anyone themselves.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#apply">Apply to join the roster</a>
+      <a class="btn btn-ghost" href="#brands">Brands: hire creators</a>
+    </div>
+  </div>
+
+  <!-- 2. How it works -->
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="sub">Two sides, one simple flow. No one films anything speculatively for a big brand and hopes. Work is briefed first, approved, then paid.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="tag">For creators</span>
+          <h3>From application to paid video</h3>
+          <ol class="steps">
+            <li><strong>Apply free.</strong> Tell us your handles, your niche, and one sample video. There is no fee just to apply.</li>
+            <li><strong>Sign the consent pack.</strong> Before you are rostered or paid, you sign the consent forms listed in Consent first below: age confirmation, likeness release, content usage licence, disclosure acknowledgement, and PDPA data consent.</li>
+            <li><strong>Get matched to briefs.</strong> When a brand fits you, you get the brief and a script starting point, plus the hook and the disclosure rules.</li>
+            <li><strong>Film and submit.</strong> Short vertical videos, filmed on your phone, in your own voice. Revisions are agreed in the brief.</li>
+            <li><strong>Get paid on approval.</strong> The brand approves the video, then payment is released. Terms are stated in writing before you film.</li>
+            <li><strong>Optional Pro.</strong> Paid members get early access to briefs, a portfolio page, script help, and automation tools. Pro is optional. It is never required to apply or to get work.</li>
+          </ol>
+        </div>
+        <div class="card" id="brands">
+          <span class="tag">For brands</span>
+          <h3>One brief, a roster of creators</h3>
+          <ol class="steps">
+            <li><strong>Send one brief.</strong> Your product, your offer, your do and do not list, and how creators are paid.</li>
+            <li><strong>We shortlist vetted creators.</strong> Career, remote-work, and AI-tool creators from our roster, matched to your audience and market.</li>
+            <li><strong>Review the videos.</strong> You approve, request the agreed revisions, or decline with a reason.</li>
+            <li><strong>Pay on approval.</strong> You only pay for videos you approve, plus the campaign fee agreed up front.</li>
+            <li><strong>See what converted.</strong> Links and affiliate codes are tracked per creator, so you can see who actually drove signups, not just views.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Consent first -->
+  <section id="consent">
+    <div class="wrap">
+      <h2>Consent first</h2>
+      <p class="sub">No creator is rostered or paid without signed consent forms on file. Applying is just an application. Before your first brief, and before any payment, we hold signed copies of:</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>The consent pack</h3>
+          <ul>
+            <li>Age and identity confirmation: you are 18 or older</li>
+            <li>Likeness and model release: your face, voice, and name in campaign content</li>
+            <li>Content usage licence: what the brand may use, where, and for how long, with the scope and duration stated in writing</li>
+            <li>Advertising disclosure acknowledgement: paid content and affiliate links are always disclosed</li>
+            <li>PDPA data consent: what personal data we collect, why, and how long we keep it</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Your rights stay yours</h3>
+          <p>Payment details are collected separately, only when a payment is due, and never through the public application form. You also sign a short code of conduct that sets out how to withdraw from the roster. Withdrawing stops new briefs. It does not rewrite licences you already granted for content a brand has paid for, and those licences state their own end dates.</p>
+          <p>If anything in a form is unclear, ask before you sign. Do not sign a form you do not understand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. The niche -->
+  <section id="niche">
+    <div class="wrap">
+      <h2>The niche: careers, remote work, and AI tools</h2>
+      <p class="sub">We are not a generic UGC marketplace. We do one category, on purpose.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Remote job platforms</h3>
+          <p>Job boards and remote-work products that need job seekers to find them, trust them, and pay for them.</p>
+        </div>
+        <div class="card">
+          <h3>AI job and career tools</h3>
+          <p>AI resume builders, auto-apply tools, interview prep, and career products where a creator has to explain the product clearly, not just hold it up.</p>
+        </div>
+        <div class="card">
+          <h3>Not generic UGC</h3>
+          <p>No skincare hauls, no random product scoops, no fake order packing. Our creators talk about work, money, and getting hired, because that is the audience brands here need.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Creator application -->
+  <section id="apply">
+    <div class="wrap">
+      <h2>Apply to join the roster</h2>
+      <p class="sub">Creators must be 18 or older. Applying is free and does not guarantee work. We reply to applications we can place. If we cannot place you yet, we will say so.</p>
+
+      <p class="note"><strong>Placeholder form:</strong> this form is not connected to a database yet. For now it opens your email app with your answers filled in. Do not send passwords, identity documents, or bank details. We will never ask for those in an application.</p>
+
+      <form action="mailto:hello@example.com?subject=CreatirCentral%20creator%20application" method="post" enctype="text/plain">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="check">
+          <input id="age" name="age_18_plus" type="checkbox" value="confirmed" required>
+          <label for="age">I confirm I am 18 years old or older.</label>
+        </div>
+        <div>
+          <label for="handle">TikTok or Instagram handle</label>
+          <input id="handle" name="handle" type="text" placeholder="@yourhandle" required>
+        </div>
+        <div>
+          <label for="followers">Followers range</label>
+          <select id="followers" name="followers_range" required>
+            <option value="">Select a range</option>
+            <option>Under 1,000</option>
+            <option>1,000 to 10,000</option>
+            <option>10,000 to 50,000</option>
+            <option>50,000 to 100,000</option>
+            <option>Over 100,000</option>
+          </select>
+        </div>
+        <div>
+          <label for="niche">Your niche</label>
+          <select id="niche-select" name="niche" required>
+            <option value="">Select a niche</option>
+            <option>Careers and job hunting</option>
+            <option>Remote work</option>
+            <option>AI tools and productivity</option>
+            <option>Study and student life</option>
+            <option>Money and adulting</option>
+            <option>Other (say what in your sample note)</option>
+          </select>
+        </div>
+        <div>
+          <label for="sample">Sample video link</label>
+          <input id="sample" name="sample_video_link" type="url" placeholder="https://..." required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="submit">Send application (placeholder)</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 6. Pricing -->
+  <section id="pricing">
+    <div class="wrap">
+      <h2>Pricing snapshot</h2>
+      <p class="sub">Launch pricing. Prices can change, and the price in your written agreement is the price that applies.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="tag">Creators</span>
+          <h3>Creator Pro</h3>
+          <p class="price">$39<small> / month</small></p>
+          <p>Optional membership for roster creators: early access to briefs, a portfolio page, script and hook help, and comment-to-link automation tools. Joining the roster and applying for work is free. Pro does not guarantee briefs, income, or followers.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Brands</span>
+          <h3>Campaign launch</h3>
+          <p class="price">$399<small> / campaign</small></p>
+          <p>Campaign setup, creator shortlisting, brief and script handling, and campaign coordination. Creator video fees and any affiliate commissions are agreed separately in writing before a campaign starts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>FAQ, with the honest parts first</h2>
+      <p class="sub">If a creator platform will not answer these plainly, do not join it.</p>
+
+      <details>
+        <summary>Does it cost anything to apply?</summary>
+        <p>No. There is no fee just to apply to join the roster, and no fee to be considered for a brief. Creator Pro is an optional paid membership with extras. It is not a ticket to work, and we do not charge creators a placement fee.</p>
+      </details>
+
+      <details>
+        <summary>Will I become famous, or get rich?</summary>
+        <p>We cannot promise that, and nobody honestly can. This is paid content work, video by video. Some videos perform well and some do not. We do not guarantee fame, followers, income, or a minimum number of briefs.</p>
+      </details>
+
+      <details>
+        <summary>How do creators get paid?</summary>
+        <p>Per approved video, at the rate stated in the brief or agreement before filming. Some brand campaigns also pay affiliate commission on sales a video drives. Those terms, including rates and payout timing, are stated in writing for each campaign.</p>
+      </details>
+
+      <details>
+        <summary>Do I have to disclose paid posts and affiliate links?</summary>
+        <p>Yes, always. Paid content must be labelled as paid or sponsored, and affiliate links must be disclosed. If a brand asks you to hide a paid relationship, tell us and do not post it.</p>
+      </details>
+
+      <details>
+        <summary>What do I have to sign before I can be rostered or paid?</summary>
+        <p>The consent pack, and nothing gets skipped: age confirmation that you are 18 or older, a likeness and model release, a content usage licence with its scope and duration stated, an advertising disclosure acknowledgement, and PDPA data consent. No signed forms on file means no roster place and no payment. Payment details are collected on a separate form, only when a payment is due.</p>
+      </details>
+
+      <details>
+        <summary>Who can apply?</summary>
+        <p>Creators aged 18 or older. We are starting with Singapore-based creators, because our first campaigns target Singapore audiences. You do not need a huge following. A clear on-camera presence and a real interest in careers, remote work, or AI tools matter more.</p>
+      </details>
+
+      <details>
+        <summary>What do brands get for the campaign fee?</summary>
+        <p>A shortlist of vetted creators in the career, remote-work, and AI-tool niche, brief and script handling, one point of contact instead of dozens of individual negotiations, and per-creator tracking of links and codes. You pay creator fees only for videos you approve.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>CreatirCentral</strong></p>
+    <p>A Motion and Still distribution project.</p>
+    <p>Creators must be 18 or older. No creator is rostered or paid without signed consent forms on file. No guaranteed fame or income. Paid content and affiliate links are always disclosed.</p>
+  </div>
+</footer>
+
+</body>
+</html>
