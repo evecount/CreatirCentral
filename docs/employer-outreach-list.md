@@ -1,8 +1,8 @@
-# Employer outreach list: free listing invitations
+# Employer outreach list: listings, notifications, and claims
 
-The pitch to every name below is identical and takes them no work: list your standard remote role with CreatirCentral free (job boards normally charge for listings), tell us the standard job description once, and matched applications arrive by email. In return the feed gains real jobs, and the membership becomes a product with something in it.
+These businesses are listed on CreatirCentral from their own public information, the Yelp model: list first, notify second, claiming the page is free. Nobody is asked permission to be listed; they are businesses and this is a business listing channel. The notification tells them they are featured, that matched applications will arrive by email, and that claiming their page (free) lets them correct it, update roles, and choose where applications go. The full sequence and its rules live in `gtm/OUTREACH.md`, Sequence A.
 
-Contact routes are public channels only (official contact pages, partnerships pages, or published business emails). No address is guessed. Outreach is sent only on Gwen's go-ahead, one batch at a time, with reply handling by the agency.
+Contact routes are public channels only (official contact pages, partnerships pages, or published business emails). No address is guessed. Notifications are sent only on Gwen's go-ahead, one batch at a time, with reply handling by the agency.
 
 ## Tier 1: the five from the original plan (competitor job platforms)
 

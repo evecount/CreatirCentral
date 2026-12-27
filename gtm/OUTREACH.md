@@ -2,17 +2,20 @@
 
 Nothing in this file is sent until Gwen gives the go-ahead for that batch, with the exact final text approved. Drafts are prepared in advance so her yes is the only missing step.
 
-## Sequence A: employers and agencies (free listings)
+## Sequence A: employers and agencies (the Yelp play)
+
+We do not ask businesses for permission to list them. CreatirCentral is a business listing channel: agencies and employers are listed from their own public information because they are businesses, the same way Yelp listed every restaurant in America before asking any of them anything. The sequence is list first, notify second, claim free third.
 
 Targets: `docs/employer-outreach-list.md`, Tier 2 first (Singapore recruitment agencies), then Tier 4.
 
-The offer, in one breath: list your standard remote role with us free, job boards normally charge you for this, tell us the standard job description once, and matched applications arrive by email. You do nothing else.
-
 Steps:
-1. One short email per organisation, to its public contact or partnerships address. No guessed addresses.
-2. One follow-up at day 7 if no reply. Never a third.
-3. On a yes: collect the standard role description, poster email for applications, and remote scope. Hand to the business manager to load into the feed.
-4. Success measure: roles live. Twenty live roles is the product threshold.
+1. **List them.** Each agency and employer gets a listing page built from public information: name, what they hire for, the standard remote roles they recruit for, public contact channel. Factual and public only; nothing scraped from behind a login, nothing invented.
+2. **Notify them.** One short message per organisation, by email or business-channel DM: you are featured on CreatirCentral, your standard roles are listed, matched applications will arrive by email, and claiming your page is free. Claiming lets them correct the listing, update roles, and choose where applications go.
+3. **One follow-up at day 7** if unclaimed. Never a third. An unclaimed listing stays up; it is a business listing, not a subscription they opted into.
+4. **On a claim:** verify the claimant is actually from that business (business email domain or the business's own channel), then hand them control of the listing. Hand role loading to the business manager.
+5. Success measure: roles live and listings claimed. Twenty live roles is the product threshold; the claim rate is the second number, because a claimed listing is a relationship.
+
+Rules that keep this clean: listings are factual and correctable on request, a business can always fix its own facts, and removal requests from a business about its own listing are honoured. We list businesses, never private individuals' personal data.
 
 ## Sequence B: brands (paid campaigns)
 
